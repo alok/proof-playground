@@ -1,5 +1,7 @@
 # Lean in the Browser
 
+[Open the playground](https://alok.blog/proof-playground/) · [Run the parity suite](https://alok.blog/proof-playground/parity.html)
+
 Run the actual Lean 4.34.1 elaborator, kernel and interpreter in a browser worker. No Lean server receives your source. Use **Check file** for theorems and commands such as `#eval`, or **Run main** for an `IO` program.
 
 The playground is not the novel part: the goal is to make browser Lean testable. The parity page runs the same fixtures in the actual browser and compares them to the official native release at Lean commit `5045d0056413266e57c625dcd7c365b10e377c52`. It checks independent expected outcomes as well as differential agreement: a matching failure is not a pass unless the fixture was meant to fail. For diagnostics, only fixture paths and platform line endings are normalized; the position, severity, message and stream remain part of the comparison.
