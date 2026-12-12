@@ -1,0 +1,110 @@
+{
+  "reference": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "results": {
+    "kernel-accept": {
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "kernel-reject": {
+      "exitCode": 1,
+      "stdout": "Main.lean:2:2: error: Tactic `rfl` failed: The left-hand side\n  2\nis not definitionally equal to the right-hand side\n  3\n\n⊢ 2 = 3\n",
+      "stderr": ""
+    },
+    "parse-reject": {
+      "exitCode": 1,
+      "stdout": "Main.lean:1:14: error: unexpected token ')'; expected term\n",
+      "stderr": ""
+    },
+    "unknown-identifier": {
+      "exitCode": 1,
+      "stdout": "Main.lean:1:7: error(lean.unknownIdentifier): Unknown identifier `not_a_real_binding`\n",
+      "stderr": ""
+    },
+    "large-nat": {
+      "exitCode": 0,
+      "stdout": "1361129467683753853853498429727072845825\n",
+      "stderr": ""
+    },
+    "saturating-subtraction": {
+      "exitCode": 0,
+      "stdout": "0\n",
+      "stderr": ""
+    },
+    "signed-int": {
+      "exitCode": 0,
+      "stdout": "-15\n",
+      "stderr": ""
+    },
+    "word-wrap": {
+      "exitCode": 0,
+      "stdout": "2\n",
+      "stderr": ""
+    },
+    "bitvector-wrap": {
+      "exitCode": 0,
+      "stdout": "4\n",
+      "stderr": ""
+    },
+    "unicode": {
+      "exitCode": 0,
+      "stdout": "λ → 안녕 🚀\n",
+      "stderr": ""
+    },
+    "stdout-program": {
+      "exitCode": 0,
+      "stdout": "15\n",
+      "stderr": ""
+    },
+    "program-exit": {
+      "exitCode": 7,
+      "stdout": "",
+      "stderr": ""
+    },
+    "warning": {
+      "exitCode": 0,
+      "stdout": "Main.lean:1:8: warning: declaration uses `sorry`\n",
+      "stderr": ""
+    },
+    "nat-div-mod-0": {
+      "exitCode": 0,
+      "stdout": "(143834261783310343, 508)\n",
+      "stderr": ""
+    },
+    "nat-div-mod-1": {
+      "exitCode": 0,
+      "stdout": "(286551364251798860, 48)\n",
+      "stderr": ""
+    },
+    "nat-div-mod-2": {
+      "exitCode": 0,
+      "stdout": "(570885696671862332, 249)\n",
+      "stderr": ""
+    },
+    "nat-div-mod-3": {
+      "exitCode": 0,
+      "stdout": "(1137371503581321101, 347)\n",
+      "stderr": ""
+    },
+    "nat-div-mod-4": {
+      "exitCode": 0,
+      "stdout": "(2266010788325165649, 366)\n",
+      "stderr": ""
+    },
+    "nat-div-mod-5": {
+      "exitCode": 0,
+      "stdout": "(4514690710200425634, 354)\n",
+      "stderr": ""
+    },
+    "nat-div-mod-6": {
+      "exitCode": 0,
+      "stdout": "(8994983776894562312, 1)\n",
+      "stderr": ""
+    },
+    "nat-div-mod-7": {
+      "exitCode": 0,
+      "stdout": "(17921694432142866086, 192)\n",
+      "stderr": ""
+    }
+  }
+}

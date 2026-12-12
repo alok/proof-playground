@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lean in the Browser</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<header><p class="eyebrow">LEAN 4.34.1 / WEBASSEMBLY</p><h1>Lean in the Browser</h1><p>Check a proof or run a program. Lean executes on your device; your source is not sent to a server.</p></header>
+<div class="toolbar">
+<label>Example <select id="example"><option value="proof">A proof that passes</option><option value="rejected">A proof that fails</option><option value="program">Run a program</option></select></label>
+<label>Mode <select id="mode"><option value="check">Check file</option><option value="run">Run main</option></select></label>
+</div>
+<label for="source">Lean source</label>
+<textarea id="source" spellcheck="false" autocapitalize="off" autocorrect="off" aria-describedby="features"></textarea>
+<div class="toolbar"><button id="run">Run Lean</button><button id="stop" disabled>Stop</button><span id="status" role="status">Ready</span></div>
+<label for="result">Lean output</label><pre id="result" tabindex="0">Output will appear here.</pre>
+<p id="features">Init only; no Mathlib or editor infoview. The first run fetches ~137 MiB. Requires a browser with WebAssembly JSPI and enough memory. Ctrl/⌘ + Enter runs the file.</p>
+<footer><a href="parity.html">Run the browser/native parity suite</a> · <a href="https://github.com/seo-rii/wasm-llvm/tree/400344e1c1b03683ec6b19da8d9fb6acd6c52040/producer/lean-browser">Runtime source and notices</a></footer>
+</main><script type="module" src="app.js"></script>
+</html>
