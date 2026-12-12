@@ -7,7 +7,9 @@ const utf8 = new TextDecoder();
 let boot;
 let running = false;
 async function get(path, sha, size) {
-  const url = new URL('./runtime/' + path, import.meta.url);
+  // Static hosts may consume .gz as precompressed siblings instead of serving raw bytes.
+  const published = path.endsWith('.gz') ? path.slice(0, -3) + '.bin' : path;
+  const url = new URL('./runtime/' + published, import.meta.url);
   const r = await fetch(url, {credentials:'omit', redirect:'error'});
   assert(r.ok, 'Runtime asset failed: ' + path + ' (' + r.status + ')');
   const b = await r.arrayBuffer();
