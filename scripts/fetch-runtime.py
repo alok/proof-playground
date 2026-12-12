@@ -14,7 +14,8 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 
 def get(prefix, name, digest):
-    target = OUT / name
+    published = name.removesuffix('.gz') + '.bin' if name.endswith('.gz') else name
+    target = OUT / published
     if target.is_file() and sha256(target.read_bytes()).hexdigest() == digest:
         return target
     with urlopen(BASE + prefix + name, timeout=90) as response:
