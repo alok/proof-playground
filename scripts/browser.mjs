@@ -32,6 +32,7 @@ try {
   await page.locator('#run').click();
   await page.waitForFunction(()=>document.querySelector('#status').textContent.startsWith('Lean exited'),{},{timeout:180000});
   assert.match(await page.locator('#result').innerText(),/^sum = 15/);
+  await fs.mkdir(new URL('../test/',import.meta.url),{recursive:true});
   await fs.writeFile(new URL('../test/browser-result.json',import.meta.url),
     JSON.stringify({browser:browser.version(),status,result,playground:'sum = 15',viewport:390},null,2)+'\n');
 } finally {await browser?.close(); server?.kill();}
